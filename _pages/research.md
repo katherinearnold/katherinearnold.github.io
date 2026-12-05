@@ -5,9 +5,9 @@ permalink: /research/
 author_profile: true
 ---
 
-<h2>Regional Languages of Italy</h2>
+<h2>Oleggese Lombard</h2>
 <p>
-Currently, I am investigating the interaction between final lengthening and phonemic vowel lenth in western varieties of Lombard, a language traditionally spoken in the Lombardy and Piedmont regions of Italy. These Western Lombard varieties are particularly interesting as vowel length constrasts are restricted to the word-final position. 
+Currently, I am investigating the phonological status of vowel duration in Oleggese Lombard, an understudied language variety of Northern Italy. It is primarily spoken in the Piedmont town of Oleggio, but also by Oleggese immigrants and their descendants around the world. Using original fieldwork recordings, I address the following questions: (1) What is the range of vowel durations present in Oleggese? (2) Is there evidence of more than one phonological length category, and if so, is length limited by position or phonological environment? I use a combination of corpus methods, such as grapheme-to-phoneme modeling and forced alignment, and acoustic analyses to determine whether the presence of a duration distinction is indicative of a phonological length contrast. 
 </p>
 
 <h2>L2 Gemination</h2>
