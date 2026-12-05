@@ -16,4 +16,16 @@ main:
 
   - title: "Contact"
     url: /contactinfo/
+main:
+  - title: "Research"
+    url: /research/
+    
+  - title: "CV"
+    url: /cv/
+
+  - title: "Contact"
+    url: /contactinfo/
+
+  - title: "IT"
+    url: "https://katherinearnold.github.io/it/"
   
